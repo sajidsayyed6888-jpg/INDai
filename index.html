@@ -1,0 +1,66 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INDai - AI Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="app">
+    <header class="header">
+      <div class="logo">INDai</div>
+      <div class="tagline">Your AI Assistant</div>
+    </header>
+
+    <main class="chat-area" id="chatArea">
+      <div class="welcome">
+        <h1>👋 Hello!</h1>
+        <p>I'm INDai. Ask me anything.</p>
+      </div>
+    </main>
+
+    <div class="input-area">
+
+      <!-- Gallery -->
+      <button id="galleryBtn" title="Gallery">🖼️</button>
+
+      <!-- Camera -->
+      <button id="cameraBtn" title="Camera">📷</button>
+
+      <input
+        type="text"
+        id="userInput"
+        placeholder="Ask INDai anything..."
+      >
+
+      <!-- Audio -->
+      <button id="audioBtn" title="Voice">🎤</button>
+
+      <!-- Send -->
+      <button id="sendBtn">➤</button>
+
+      <!-- Hidden Gallery Input -->
+      <input
+        type="file"
+        id="galleryInput"
+        accept="image/*"
+        style="display:none;"
+      >
+
+      <!-- Hidden Camera Input -->
+      <input
+        type="file"
+        id="cameraInput"
+        accept="image/*"
+        capture="environment"
+        style="display:none;"
+      >
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

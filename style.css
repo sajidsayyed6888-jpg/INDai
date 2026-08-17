@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #222;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.welcome {
+  width: 100%;
+  max-width: 600px;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.welcome h1 {
+  margin-top: 0;
+  font-size: 32px;
+}
+
+.welcome p {
+  color: #666;
+}
+
+.input-area {
+  display: flex;
+  gap: 8px;
+  margin-top: 25px;
+  align-items: center;
+}
+
+#userInput {
+  flex: 1;
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 16px;
+  outline: none;
+}
+
+#userInput:focus {
+  border-color: #111;
+}
+
+/* Camera, Gallery & Audio buttons */
+#galleryBtn,
+#cameraBtn,
+#audioBtn {
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  cursor: pointer;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+#galleryBtn:hover,
+#cameraBtn:hover,
+#audioBtn:hover {
+  background: #f0f0f0;
+}
+
+/* Send button */
+#sendBtn {
+  height: 45px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 12px;
+  background: #111;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+#sendBtn:hover {
+  opacity: 0.85;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .input-area {
+    gap: 6px;
+  }
+
+  #galleryBtn,
+  #cameraBtn,
+  #audioBtn {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  #sendBtn {
+    height: 40px;
+    padding: 0 14px;
+  }
+
+  #userInput {
+    padding: 12px;
+    font-size: 14px;
+  }
+}
