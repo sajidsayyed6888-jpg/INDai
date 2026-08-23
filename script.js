@@ -118,7 +118,9 @@ document.addEventListener("DOMContentLoaded", () => {
         headers: {
           "Content-Type": "application/json"
         },
-        body: JSON.stringify({ question })
+        body: JSON.stringify({
+          message: question
+        })
       });
 
       const data = await response.json();
@@ -126,19 +128,27 @@ document.addEventListener("DOMContentLoaded", () => {
       loading.remove();
 
       if (!response.ok) {
-        addMessage("API response nahi aa raha.", "ai");
+        addMessage(
+          data.error || "API response nahi aa raha.",
+          "ai"
+        );
         console.error("API Error:", data);
         return;
       }
 
       addMessage(
-        data.answer || "Koi answer nahi mila.",
+        data.reply || "Koi answer nahi mila.",
         "ai"
       );
 
     } catch (error) {
       loading.remove();
-      addMessage("Connection error.", "ai");
+
+      addMessage(
+        "Connection error.",
+        "ai"
+      );
+
       console.error("Connection Error:", error);
 
     } finally {
